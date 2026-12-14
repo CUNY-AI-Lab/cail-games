@@ -57,7 +57,7 @@ export const games = [
   },
   {
     id:'cli-adventures', title:'CLI Adventures', author:'Zach Muhlbauer',
-    github:'https://github.com/zmuhls/cli-adventures',
+    github:'https://github.com/CUNY-AI-Lab/cli-adventures',
     play:'https://cli-adventures.ailab-452.workers.dev/', accent:'blue',
     teaser:'Learn the command line, then put an AI agent to work in it',
     paragraphs:[
